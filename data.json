@@ -1,0 +1,9 @@
+{
+  "whisperPath": "whisper",
+  "whisperModel": "base",
+  "languages": "en,ru",
+  "lastLanguage": "ru",
+  "claudeEnabled": false,
+  "claudePath": "claude",
+  "claudePrompt": "Proofread the following transcribed speech. Fix grammar, punctuation and spelling. Return only the corrected text, no explanations, no quotes."
+}

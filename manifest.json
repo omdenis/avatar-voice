@@ -1,0 +1,9 @@
+{
+  "id": "avatar-voice",
+  "name": "Avatar Voice",
+  "version": "1.0.14",
+  "minAppVersion": "0.15.0",
+  "description": "Records audio from microphone, transcribes via Whisper, and inserts text at cursor position",
+  "author": "Denis Miller",
+  "isDesktopOnly": true
+}
